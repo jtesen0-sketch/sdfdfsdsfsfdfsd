@@ -1,0 +1,94 @@
+.NotificationsWrapper {
+    position: fixed;
+    bottom: 0vw;
+    right: 0vw;
+    display: flex;
+    flex-direction: column;
+    gap: .5208vw;
+    z-index: 9999;
+    pointer-events: none;
+}
+
+.Notification {
+    background-color: #000000e6;
+    padding: .5208vw;
+    width: 18.2292vw;
+    min-width: 18.2292vw;
+    display: flex;
+    flex-direction: row;
+    gap: .5vw;
+    align-items: center;
+    color: #fff;
+    position: relative;
+    font-family: Inter;
+    pointer-events: auto;
+    opacity: 0;
+    transform: translateY(1.5vw) translate(120%);
+    transition: opacity .2s ease, transform 1.25s ease;
+
+    &.enter {
+        opacity: 1;
+        transform: translateY(0) translate(0);
+    }
+
+    &.exit {
+        opacity: 0;
+        transform: translateY(1.5vw) translate(20%);
+    }
+
+    i {
+        margin-left: .5vw;
+        font-size: 1.25vw;
+        flex-shrink: 0;
+    }
+
+    .NotificationBorder {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: .35vw;
+        height: 100%;
+    }
+
+    .NotificationContent {
+        display: flex;
+        flex-direction: column;
+        gap: .25rem;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .NotificationTitle {
+        font-size: .7292vw;
+        font-weight: 700;
+    }
+
+    .NotificationDesc {
+        font-size: .625vw;
+        word-wrap: break-word;
+        color: #aaa;
+    }
+
+    .NotificationProgress {
+        position: absolute;
+        display: flex;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 0%;
+        height: .2vw;
+        background-color: #278cff;
+        animation-name: progress;
+        animation-timing-function: linear;
+    }
+}
+
+@keyframes progress {
+    0% {
+        width: 100%;
+    }
+
+    to {
+        width: 0%;
+    }
+}

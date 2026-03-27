@@ -1,0 +1,670 @@
+@import"https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap";
+@import"https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap";
+@import"https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap";
+
+:root {
+    --menu-color: 168, 25, 56
+}
+
+.Desc {
+    position: absolute;
+    display: flex;
+    left: 50%;
+    bottom: 4vw;
+    transform: translate(-50%);
+    width: auto;
+    height: 1.3021vw;
+    background-color: #000c;
+    border-radius: .2604vw;
+    padding: 14px;
+    font-family: Inter;
+    font-weight: 180;
+    font-size: .651vw;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+
+    span {
+        margin-bottom: .0521vw;
+    }
+}
+
+.PWrapper {
+    position: absolute;
+    display: flex;
+    left: 4vw;
+    top: 50%;
+    transform: translateY(-50%);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: Inter;
+
+    .PElements {
+        position: relative;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: row;
+        gap: .2604vw;
+
+        .PScroll {
+            position: absolute;
+            display: flex;
+            left: -.8vw;
+            width: .5208vw;
+            height: 100%;
+            background-color: #000;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: .1042vw;
+            border-radius: .1042vw;
+
+            i {
+                font-size: .5208vw;
+                color: #fff;
+            }
+
+            .PSProgressWrapper {
+                position: relative;
+                display: flex;
+                width: .2083vw;
+                height: 93%;
+                justify-content: center;
+                align-items: flex-start;
+            }
+
+            .PSProgress {
+                position: relative;
+                display: flex;
+                width: .2083vw;
+                margin-top: .1302vw;
+                background-color: rgb(var(--menu-color));
+                box-shadow: 0 0 .1042vw .0521vw rgba(var(--menu-color),1);
+                transition: top .25s ease,height .25s ease
+            }
+        }
+
+        .PRightElements {
+            position: relative;
+            display: flex;
+            width: 19.0104vw;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column
+        }
+    }
+
+    .PBanner {
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: 5.4688vw;
+        justify-content: center;
+        align-items: center;
+        border: .0521vw solid black;
+        border-top-left-radius: .4167vw;
+        border-top-right-radius: .4167vw;
+        overflow: hidden;
+
+        img {
+            position: absolute;
+            display: flex;
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .PCategories {
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: 1.5625vw;
+        margin-bottom: .2604vw;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        background-color: #000;
+        border-left: .0521vw solid black;
+        border-right: .0521vw solid black;
+        border-bottom: .0521vw solid black;
+        border-bottom-left-radius: .3125vw;
+        border-bottom-right-radius: .3125vw;
+        overflow: hidden;
+
+        .PCategory {
+            position: relative;
+            display: flex;
+            flex: 1;
+            text-align: center;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            font-size: .65vw;
+            font-weight: 300;
+            color: #fff;
+            border-bottom-left-radius: .3125vw;
+            border-bottom-right-radius: .3125vw;
+
+            &.active {
+                background: linear-gradient(0deg, rgba(var(--menu-color), 10) 0%, rgba(var(--menu-color), .1) 100%);
+            }
+
+            &:only-child {
+                position: absolute;
+                display: flex;
+                left: 0vw;
+                font-size: .625vw;
+                padding: 0 .8vw;
+                justify-content: flex-start;
+            }
+
+            &:last-child {
+                border-right: none;
+            }
+        }
+    }
+
+    .PTabs {
+        position: relative;
+        display: flex;
+        width: 19.0104vw;
+        height: auto;
+        max-height: 14.0625vw;
+        padding-bottom: .0521vw;
+        justify-content: flex-start;
+        align-items: center;
+        flex-direction: column;
+        background-color: #0009;
+        border-radius: .3125vw;
+        overflow-y: hidden;
+
+        .PTab {
+            position: relative;
+            display: flex;
+            width: 100%;
+            height: 1.5625vw;
+            min-height: 1.5625vw;
+            max-height: 1.5625vw;
+            justify-content: center;
+            align-items: center;
+
+            .PTLabel {
+                position: absolute;
+                display: block;
+                left: .5vw;
+                width: 60%;
+                height: 60%;
+                font-size: .625vw;
+                font-weight: 300;
+                color: #fff;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                text-wrap: nowrap;
+                white-space: nowrap;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .PTDLabel {
+                position: absolute;
+                display: flex;
+                left: .5vw;
+                font-size: .625vw;
+                color: #fff;
+            }
+
+            i {
+                position: absolute;
+                display: flex;
+                right: .65vw;
+                font-size: .625vw;
+                color: #fff;
+            }
+
+            .TOptions {
+                position: absolute;
+                display: flex;
+                right: .65vw;
+                width: 7.8125vw;
+                justify-content: flex-end;
+                align-items: center;
+                flex-direction: row;
+                gap: .5208vw;
+
+                .Scrollable {
+                    position: relative;
+                    display: flex;
+                    right: .15vw;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: row;
+                    gap: .2604vw;
+                    font-size: .625vw;
+                    font-weight: 250;
+                    color: #fff;
+                }
+
+                .Checkbox {
+                    position: relative;
+                    display: flex;
+                    right: 0vw;
+                    width: 1.5625vw;
+                    height: .7813vw;
+                    justify-content: center;
+                    align-items: center;
+                    background-color: #1e1e1e;
+                    border-radius: 5vw;
+
+                    &.Checked {
+                        background: rgb(var(--menu-color));
+
+                        .Inside {
+                            left: .95vw;
+                        }
+                    }
+
+                    .Inside {
+                        position: absolute;
+                        display: flex;
+                        left: .15vw;
+                        margin-bottom: .065vw;
+                        width: .4167vw;
+                        height: .4167vw;
+                        background-color: #fff;
+                        border-radius: .2604vw;
+                        transition: .25s all;
+                    }
+                }
+
+                .Slider {
+                    position: relative;
+                    display: flex;
+                    right: .15vw;
+                    width: 2.3438vw;
+                    height: .2083vw;
+                    justify-content: flex-start;
+                    align-items: center;
+                    background-color: #1e1e1e;
+                    border-radius: .2604vw;
+
+                    .Progress {
+                        position: absolute;
+                        display: flex;
+                        height: 100%;
+                        justify-content: center;
+                        align-items: center;
+                        background: rgb(255, 255, 255);
+                        border-radius: .2604vw;
+
+                        .Thumb {
+                            position: absolute;
+                            display: flex;
+                            right: 0vw;
+                            width: .4167vw;
+                            height: .4167vw;
+                            background-color: #fff;
+                            border-radius: .5208vw;
+                        }
+                    }
+                }
+            }
+
+            .Checkbox {
+                position: absolute;
+                display: flex;
+                right: .65vw;
+                width: 1.5625vw;
+                height: .7813vw;
+                justify-content: center;
+                align-items: center;
+                background-color: #1e1e1e;
+                border-radius: 5vw;
+
+                &.Checked {
+                    background: rgb(var(--menu-color));
+
+                    .Inside {
+                        left: .95vw;
+                    }
+                }
+
+                .Inside {
+                    position: absolute;
+                    display: flex;
+                    left: .15vw;
+                    margin-bottom: .065vw;
+                    width: .4167vw;
+                    height: .4167vw;
+                    background-color: #fff;
+                    border-radius: .2604vw;
+                    transition: .25s all;
+                }
+            }
+
+            .Slider {
+                position: absolute;
+                display: flex;
+                right: .65vw;
+                width: 2.3438vw;
+                height: .2083vw;
+                justify-content: flex-start;
+                align-items: center;
+                background-color: #1e1e1e;
+                border-radius: .2604vw;
+
+                .Progress {
+                    position: absolute;
+                    display: flex;
+                    height: 100%;
+                    justify-content: center;
+                    align-items: center;
+                    background: rgb(225, 225, 225);
+                    border-radius: .2604vw;
+
+                    .Thumb {
+                        position: absolute;
+                        display: flex;
+                        right: 0vw;
+                        width: .4167vw;
+                        height: .4167vw;
+                        background-color: #e1e1e1;
+                        border-radius: .5208vw;
+                    }
+                }
+            }
+
+            .Scrollable {
+                position: absolute;
+                display: flex;
+                right: .65vw;
+                justify-content: center;
+                align-items: center;
+                flex-direction: row;
+                gap: .2604vw;
+                font-size: .625vw;
+                font-weight: 250;
+                color: #fff;
+            }
+
+            .Divider {
+                position: absolute;
+                left: 50%;
+                transform: translate(-50%);
+                display: flex;
+                width: 92%;
+                justify-content: space-between;
+                align-items: center;
+                flex-direction: row;
+                gap: .2604vw;
+
+                .Left, .Right {
+                    position: relative;
+                    display: flex;
+                    width: 15%;
+                    height: .2083vw;
+                    background-color: #e1e1e1;
+                    border-radius: 5vw;
+                    min-width: 0;
+                }
+
+                .Label {
+                    position: relative;
+                    display: flex;
+                    font-size: .625vw;
+                    font-weight: 300;
+                    color: #e1e1e1;
+                    white-space: nowrap;
+                    padding: 0 .5vw;
+                }
+            }
+        }
+    }
+
+    .Metadata {
+        position: absolute;
+        display: flex;
+        width: 13.8021vw;
+        right: -14.25vw;
+        top: 0vw;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: .2083vw;
+        background-color: #0f0f0fe6;
+        border-radius: .2604vw;
+        padding: .5208vw;
+
+        .Title {
+            position: relative;
+            display: flex;
+            width: 98%;
+            height: .7813vw;
+            justify-content: flex-start;
+            align-items: center;
+            color: #fffc;
+
+            span {
+                display: block;
+                width: 100%;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                font-family: Inter;
+                font-style: normal;
+                font-weight: 350;
+                font-size: .625vw;
+                line-height: .7813vw;
+                text-align: center;
+            }
+        }
+
+        .Line {
+            position: relative;
+            display: flex;
+            width: 98%;
+            height: .013vw;
+            margin-top: .2083vw;
+            background-color: #ffffff40;
+        }
+
+        .Values {
+            position: relative;
+            display: flex;
+            width: 98%;
+            margin-top: .3125vw;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: .2604vw;
+
+            .Value {
+                position: relative;
+                display: flex;
+                width: 100%;
+                justify-content: flex-start;
+                align-items: center;
+
+                .Key {
+                    position: relative;
+                    display: flex;
+                    height: .7813vw;
+                    font-family: Inter;
+                    font-style: normal;
+                    font-weight: 250;
+                    font-size: .625vw;
+                    line-height: .7813vw;
+                    align-items: center;
+                    color: #fff;
+                }
+
+                .Val {
+                    position: absolute;
+                    display: flex;
+                    right: 0vw;
+                    justify-content: flex-end;
+                    align-items: center;
+                    flex-direction: row;
+                    gap: .2604vw;
+
+                    span {
+                        height: .7813vw;
+                        font-family: Inter;
+                        font-style: normal;
+                        font-weight: 250;
+                        font-size: .625vw;
+                        line-height: .7813vw;
+                        align-items: center;
+                        color: #fff;
+                    }
+
+                    .Status {
+                        position: relative;
+                        display: flex;
+                        width: .2604vw;
+                        height: .7813vw;
+                        background-color: #000;
+                        border-radius: .0781vw;
+                        justify-content: center;
+                        align-items: flex-end;
+                        overflow: hidden;
+
+                        .Progress {
+                            position: absolute;
+                            display: flex;
+                            width: 100%;
+                            bottom: 0vw;
+                            transition: .25s height;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .PFooter {
+        position: relative;
+        display: flex;
+        width: 19.0104vw;
+        height: 1.5625vw;
+        margin-top: .2083vw;
+        justify-content: center;
+        align-items: center;
+        background-color: #000;
+        border-radius: .3125vw;
+
+        img {
+            position: absolute;
+            display: flex;
+            left: .3vw;
+            width: 1.0417vw;
+        }
+
+        .PBuild {
+            position: absolute;
+            display: flex;
+            left: .5vw;
+            font-size: .625vw;
+            font-weight: 250;
+            color: #fff;
+        }
+
+        .PIndicator {
+            position: absolute;
+            display: flex;
+            right: .5vw;
+            font-size: .625vw;
+            font-weight: 250;
+            color: #fff;
+        }
+    }
+}
+
+.Overlay {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: #0009;
+}
+
+@keyframes blink {
+    to {
+        visibility: hidden;
+    }
+}
+
+.Crosshair {
+    position: absolute;
+    display: flex;
+    left: 50%;
+    top: 50%;
+    width: 1.25vw;
+    transform: translate(-50%, -50%);
+    color: #fff;
+}
+
+.FCWrapper {
+    position: absolute;
+    display: flex;
+    left: 50%;
+    bottom: 4vw;
+    max-height: 13.0208vw;
+    transform: translate(-50%);
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    font-family: Inter;
+    gap: .2083vw;
+    overflow: hidden;
+
+    .Option {
+        position: relative;
+        display: flex;
+        font-size: .625vw;
+        font-weight: 300;
+        color: #ffffff4d;
+
+        &.Selected {
+            color: #fff;
+            font-weight: 300;
+            text-shadow: -.0781vw -.0781vw 0 #000000, .0781vw -.0781vw 0 #000000, -.0781vw .0781vw 0 #000000, .0781vw .0781vw 0 #000000;
+        }
+    }
+}
+
+html {
+    color-scheme: normal !important;
+}
+
+body {
+    background: none !important;
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    height: 100vh;
+    user-select: none;
+    overflow: hidden !important;
+}
+
+p {
+    margin: 0;
+}
+
+#root {
+    height: 100%;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, Courier New, monospace;
+}
+
+::-webkit-scrollbar {
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
+    width: 0;
+    height: 0;
+}

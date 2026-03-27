@@ -1,0 +1,102 @@
+.InputWrapper {
+    position: absolute;
+    left: 50%;
+    bottom: 8vw;
+    width: 26.0417vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transform: translateX(-50%);
+    background-color: #00000080;
+    border-radius: .26vw;
+    overflow: hidden;
+
+    font-family: Inter;
+}
+
+/* ---------------- Header ---------------- */
+
+.InputWrapper .Header {
+    width: 100%;
+    height: 1.3vw;
+
+    display: flex;
+    align-items: center;
+    gap: .26vw;
+
+    padding-left: .3vw;
+    border-bottom: .052vw solid rgb(var(--menu-color));
+
+    background: rgba(0, 0, 0, 0.705);
+    color: #fff;
+    font-size: .62vw;
+    font-weight: 300;
+}
+
+.InputWrapper .Header img {
+    width: 1.45vw;
+    height: 1.25vw;
+}
+
+.InputWrapper .Header .Line {
+    width: .052vw;
+    height: .78vw;
+    background-color: #ffffff40;
+}
+
+.InputWrapper .Header i {
+    margin-left: .5vw;
+}
+
+/* ---------------- Body ---------------- */
+
+.InputWrapper .Body {
+    width: 100%;
+    height: 1.82vw;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #a7a7a717;
+    color: #fff;
+    font-size: .62vw;
+    font-weight: 300;
+}
+
+.InputWrapper .Body .InsideCon {
+    position: absolute;
+    width: 98.25%;
+    height: 72%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    background-color: #0B0B0B;
+    border-radius: .10vw;
+    padding-left: .45vw;
+}
+
+/* Cursor blink effect */
+.InputWrapper .Body .InsideCon span:after {
+    content: "";
+    width: .052vw;
+    height: .6vw;
+    margin-left: .1vw;
+
+    background: #fff;
+    animation: blink 1s steps(2, start) infinite;
+}
+
+/* Input text */
+.InputWrapper .Body span {
+    position: absolute;
+    left: .45vw;
+}
+
+@keyframes blink {
+    to { visibility: hidden; }
+}
